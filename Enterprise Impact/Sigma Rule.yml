@@ -1,0 +1,25 @@
+title: Suspicious Changes to Critical Enterprise Systems
+id: 6d9c2a10-3b51-4f72-8a64-1e5d7c9b2034
+status: experimental
+description: Identifies potentially suspicious file and system configuration changes on critical enterprise assets for defensive investigation.
+author: Cybersecurity Research Project
+date: 2026/12/04
+logsource:
+category: file_event
+detection:
+selection:
+EventType:
+- file_change
+- file_delete
+- configuration_change
+filter:
+AssetCriticality: critical
+condition: selection and filter
+falsepositives:
+- Authorized software updates
+- Scheduled maintenance
+- Legitimate administrative activity
+level: high
+tags:
+- attack.impact
+- attack.t1486
