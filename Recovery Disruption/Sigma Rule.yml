@@ -1,0 +1,15 @@
+title: Suspicious Backup Configuration or Recovery Changes
+id: 8f2a7c91-5d34-4b61-9e20-123456789abc
+status: experimental
+description: >
+  Detects illustrative log events involving backup failures,
+  backup configuration changes, or recovery test failures.
+author: Cybersecurity Research Project
+date: 2026-12-04
+logsource:
+  category: application
+  product: windows
+detection:
+  selection_backup_failure:
+    event_type: backup_job
+    status: failed
