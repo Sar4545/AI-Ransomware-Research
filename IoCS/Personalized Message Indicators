@@ -1,0 +1,27 @@
+Personalized Message Indicators
+
+1. Purpose
+
+This document records synthetic indicators that may help identify suspicious personalized social-engineering messages.
+
+These are educational examples, not verified indicators from a real ransomware campaign.
+
+2. Synthetic Message Indicators
+
+Indicator| Example| Security Concern
+Unexpected urgency| Immediate action required| May pressure recipients
+Unknown sender| Message from an unfamiliar address| Sender may be untrusted
+Payment-related language| Payment required| May indicate extortion
+Recovery-related language| Recovery instructions| Could be associated with a suspicious demand
+Threatening language| Your files are locked| May indicate a ransomware-related message
+
+3. Sample Detection Keywords
+
+The following fictional markers are used in the research demonstration:
+
+- YOUR_FILES_ARE_LOCKED
+- PAYMENT_REQUIRED
+- RECOVERY_INSTRUCTIONS
+- IMMEDIATE_ACTION_REQUIRED
+
+4. Investigation

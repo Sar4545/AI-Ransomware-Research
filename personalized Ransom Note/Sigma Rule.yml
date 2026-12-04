@@ -1,0 +1,28 @@
+title: Suspicious Ransom-Related Email Language
+id: 8b7f2c10-4a31-4e6d-9c52-1a7e5b3d9012
+status: experimental
+description: Detects email messages containing selected suspicious urgency or ransom-related phrases for defensive review.
+author: Cybersecurity Research Project
+date: 2026/12/04
+logsource:
+category: email
+detection:
+selection:
+body|contains:
+- 'your files are locked'
+- 'payment required'
+- 'recovery instructions'
+- 'immediate action required'
+condition: selection
+falsepositives:
+- Legitimate security-awareness training messages
+- Authorized incident-response notifications
+level: medium
+tags:
+- attack.t1566
+- attack.initial_access
+
+
+**Important:** Yeh illustrative Sigma rule hai. Isko actual email environment mein use karne se pehle apne SIEM ke log format ke saath validate karna hoga.
+
+Save hone ke baad mujhe **“Saved”** bataiye. Phir hum Topic 2 ke IoCs document par jayenge.
