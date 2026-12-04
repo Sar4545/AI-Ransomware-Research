@@ -1,0 +1,4 @@
+YOUR_FILES_ARE_LOCKED
+
+This is a synthetic cybersecurity research test.
+No real files are encrypted.
